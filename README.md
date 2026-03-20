@@ -1,4 +1,4 @@
-# Guess-the- number gaame
+# Guess-the- number game
 this is a simple c program where the user guesses a number
 
 ##features
